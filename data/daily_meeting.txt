@@ -1,0 +1,21 @@
+nghia.nguyen6 (lead): Chào team, hôm nay mình muốn cập nhật tiến độ ba luồng chính: Điện, Nước và Noti. Anh em lần lượt báo cáo nhé.
+
+phu.tran1 (dev): Em đang fix bug trong flow thanh toán Điện, lỗi retry khi hệ thống EVN trả về pending. Em dự kiến hôm nay sẽ hoàn tất và push branch hotfix.
+
+bao.tran4 (dev): Em support task Điện cùng Phú. Ngoài ra em đang tối ưu query Oracle để giảm thời gian xử lý hóa đơn. Deadline là cuối tuần này.
+
+hoang.ngo (dev): Em phụ trách phần API Billing cho Điện, hôm qua em đã viết unit test, hôm nay sẽ tích hợp với service PaymentTracking.
+
+phuc.duong (dev): Em đang làm task Nước. Hiện tại đã hoàn thành logic check customer info, còn lại phần pending transaction em sẽ code nốt trong hai ngày tới.
+
+tien.nguyen23 (app): Bên app, em đang làm màn hình hiển thị hóa đơn Nước. Hôm nay em sẽ bàn giao cho QA test.
+
+hiej.nguyen13 (app): Em tập trung vào task Noti. Đã implement xong push notification cho hóa đơn Điện, còn phần Nước em cần thêm thông tin từ backend.
+
+anh.ho (qc): QA đã test luồng thanh toán Điện, còn một số case chưa pass do timeout. Em sẽ phối hợp với dev để retest sau khi có bản hotfix.
+
+khai.pham (qc): Em đang chuẩn bị test cho luồng Nước. Khi Phúc hoàn thành backend thì em sẽ chạy regression.
+
+nghia.nguyen6 (lead): Tốt. Anh nhắc lại: Điện cần release trong tuần này, Nước target tuần sau, Noti phải đồng bộ cho cả hai loại hóa đơn.
+
+nghia.nguyen6 (lead): Ngoài ra, PO BU yêu cầu tất cả các task Điện, Nước và Noti phải xử lý xong trong tuần này để kịp trình demo cho khách hàng. Mọi người chú ý deadline nhé.

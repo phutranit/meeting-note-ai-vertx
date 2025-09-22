@@ -1,0 +1,4 @@
+com\momo\meeting\GoogleChatClient.class
+com\momo\meeting\DrivePollerVerticle.class
+com\momo\meeting\MainVerticle.class
+com\momo\meeting\AiSummarizer.class

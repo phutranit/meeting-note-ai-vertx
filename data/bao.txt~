@@ -1,0 +1,4 @@
+Alice: Today we need to finalize the Q3 roadmap.
+Bob: We had an issue with payment retry logic yesterday; some transactions got stuck.
+Alice: Let's prepare a hotfix branch and release it by next week.
+Charlie: I’ll schedule a UAT session before release.
